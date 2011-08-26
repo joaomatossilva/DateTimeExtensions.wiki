@@ -1,6 +1,6 @@
 ## Welcome to the DateTimeExtensions wiki!
 
-This project intends to distribute general functionalities around DateTime type that aren't included by default on the CLR.
+This project contains some extensions for System.DateTime to use calculations based on working days (non weekends or holidays).
 
 ### Functionalities
  * [[Working Days]]
