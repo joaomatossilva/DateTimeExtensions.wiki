@@ -6,4 +6,5 @@ Since business holidays or even weekends may vary depending on the business poli
 Most of these examples are based on unit tests. I think this is the best way for you to have a real notion of how this library behaves. All examples are included on the source code in test project (ExampleTests.cs).  
 
  * [[Add Subtract Working Days]]
+ * [[Holidays]]
  * [[Extensibility]]
