@@ -17,12 +17,13 @@ Thru this extension on DateTime, it's possible to get all holidays for a given c
     }
 
 
-Currently we support the following culture specific holidays:
- * pt-PT
- * pt-BR
- * en-GB
- * en-US
- * fr-FR
- * de-DE
- * es-ES
+Currently we support the following culture specific holidays:  
+*  pt-PT  
+*  pt-BR  
+*  en-GB  
+*  en-US  
+*  fr-FR  
+*  de-DE  
+*  es-ES  
+
 If your culture is not specified here, feel free to fork this project and contribute it. I'll add some cultures from time to time.
