@@ -4,4 +4,5 @@ This project contains some extensions for System.DateTime to use calculations ba
 
 ### Functionalities
  * [[Working Days]]
+ * [[Holidays]] Listing
  * [[Next Previous WeekDay]]
