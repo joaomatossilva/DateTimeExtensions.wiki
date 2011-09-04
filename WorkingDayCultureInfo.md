@@ -1,4 +1,4 @@
-The `WorkingDayCultureInfo` is the core class on wich is based the definition of any given date it's a working day or not.
+The `WorkingDayCultureInfo` is the core class on which is based the definition of any given date it's a working day or not.
 It relies on two methods:
     
     public bool IsWorkingDay(DayOfWeek dayOfWeek)
