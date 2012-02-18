@@ -1,8 +1,9 @@
 ## Welcome to the DateTimeExtensions wiki!
 
-This project contains some extensions for System.DateTime to use calculations based on working days (non weekends or holidays).
+This project is a merge of several common DateTime operations on the form of extensions to System.DateTime type, including natural date difference text (precise and human rounded) and working days calculations.
+Includes support for several culture locales.
 
-### Functionalities
- * [[Working Days]]
- * [[Holidays]] Listing
- * [[Next Previous WeekDay]]
+### Major Features
+ * [[Working Days Calculations]]
+ * [[Date Difference To Natural Text]]
+
