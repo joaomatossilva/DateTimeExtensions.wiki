@@ -6,4 +6,4 @@ Includes support for several culture locales.
 ### Major Features
  * [[Working Days Calculations]]
  * [[Date Difference To Natural Text]]
-
+ * [[General goto dates]]
