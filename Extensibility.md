@@ -17,17 +17,17 @@ This is an example of a custom IHolidayStrategy that defines Today as an holiday
 
     [Test]
     public void provide_custom_strategies() {
-        var customWorkingDayCultureInfo = new WorkingDayCultureInfo() {
+        var customDateTimeCultureInfo = new DateTimeCultureInfo() {
             LocateHolidayStrategy = (name) => new CustomHolidayStrategy() ,
         };
 
-        Assert.IsTrue(DateTime.Today.IsWorkingDay(customWorkingDayCultureInfo) == false);
-        Assert.IsTrue(DateTime.Today.AddDays(1).IsWorkingDay(customWorkingDayCultureInfo) == true);
+        Assert.IsTrue(DateTime.Today.IsWorkingDay(customDateTimeCultureInfo) == false);
+        Assert.IsTrue(DateTime.Today.AddDays(1).IsWorkingDay(customDateTimeCultureInfo) == true);
     }
 
 This is another example that defines a 3-day weekend (even if this specific case is not common in a real world application, there are cases of working turns rotations that the day off isn't on weekends):  
 
-    public class CustomWorkingDayCultureInfo : IWorkingDayCultureInfo {
+    public class CustomDateTimeCultureInfo : IDateTimeCultureInfo {
         public bool IsWorkingDay(DateTime date) {
             return true;
         }
@@ -56,9 +56,9 @@ This is another example that defines a 3-day weekend (even if this specific case
 
     [Test]
     public void provide_custom_culture() {
-        var customWorkingDayCultureInfo = new CustomWorkingDayCultureInfo();
+        var customDateTimeCultureInfo = new CustomDateTimeCultureInfo();
         var today = DateTime.Today;
         var next_friday = today.NextDayOfWeek(DayOfWeek.Friday);
     
-        Assert.IsTrue(next_friday.IsWorkingDay(customWorkingDayCultureInfo) == false);
+        Assert.IsTrue(next_friday.IsWorkingDay(customDateTimeCultureInfo) == false);
     }
