@@ -14,9 +14,9 @@ You can allways explicitly define explicitly the WorkingDayCultureInfo you wish 
     
     [Test]
     public void recomended_calculation() {
-        var workingDayCultureInfo = new WorkingDayCultureInfo("pt-PT");
+        var dateTimeCultureInfo = new DateTimeCultureInfo("pt-PT");
         var friday = new DateTime(2011, 5, 13); // A friday
-        var friday_plus_two_working_days = friday.AddWorkingDays(2, workingDayCultureInfo); // friday + 2 working days
+        var friday_plus_two_working_days = friday.AddWorkingDays(2, dateTimeCultureInfo); // friday + 2 working days
 
         Assert.IsTrue(friday_plus_two_working_days == friday.AddDays(4));
         Assert.IsTrue(friday_plus_two_working_days.DayOfWeek == DayOfWeek.Tuesday);
