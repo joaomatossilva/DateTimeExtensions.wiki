@@ -3,7 +3,9 @@
 This extensions can compare two dates in natural language based on the current locale on 
 current thread CultureInfo.
 There are 2 API points for them:
+
 - fromDate.ToNaturalText(toTime, bool round = true)
+
 - fromDate.ToExactNaturalText(toTime)
 
 The first will return the most valuable time component with value > 0. The round flag will 
