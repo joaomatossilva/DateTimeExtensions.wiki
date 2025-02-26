@@ -7,3 +7,6 @@ Includes support for several culture locales.
  * [[Working Days Calculations]]
  * [[Date Difference To Natural Text]]
  * [[General goto dates]]
+
+
+https://github.com/joaomatossilva/DateTimeExtensions.wiki.gitInstall-Package DateTimeExtensions -Version 5.9.0 -Source https://www.myget.org/F/datetimeextensions/api/v3/index.json
